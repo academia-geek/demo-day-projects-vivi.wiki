@@ -1,6 +1,7 @@
 * [Welcome](https://github.com/academia-geek/demo-day-projects-vivi/wiki#welcome-to-vivi)
 * [Landing Page](https://github.com/academia-geek/demo-day-projects-vivi/wiki/Architecture#landing-page)
 * [Get Started](https://github.com/academia-geek/demo-day-projects-vivi/wiki/Getting-Started#get-started)
+* [ViVi for Business](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Business)
 * [Add Events](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Business#add-event)
 * [ViVi for Tourists](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists)
 * [Home](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#home)
