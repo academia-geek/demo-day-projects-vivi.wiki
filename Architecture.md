@@ -13,7 +13,7 @@
 - [Merriweather](https://fonts.google.com/Merriweather)
 
 ## Landing Page
-Page create using [Bootstrap](https://getbootstrap.com/), [Styled Components](https://styled-components.com/), [Ant Design](https://ant.design/) and [React Router](https://reactrouter.com/).
+Page created using [Bootstrap](https://getbootstrap.com/), [Styled Components](https://styled-components.com/), [Ant Design](https://ant.design/) and [React Router](https://reactrouter.com/).
 
 This page is for information about the page, with us history, contact form and events.
 
