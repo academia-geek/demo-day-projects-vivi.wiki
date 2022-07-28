@@ -32,3 +32,6 @@ This page is for information about the page, with us history, contact form and e
 ### Mobile
 ![Landing Page - Mobile](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981007/landing-mobile_kcorbq.png)
 ![Landing Page - Mobile](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981009/landing-mobile2_ut7aut.png)
+
+# [ViVi for Tourists](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists)
+# [ViVi for Business](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Business)
