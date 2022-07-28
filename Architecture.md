@@ -15,7 +15,7 @@
 ## Landing Page
 Page created using [Bootstrap](https://getbootstrap.com/), [Styled Components](https://styled-components.com/), [Ant Design](https://ant.design/) and [React Router](https://reactrouter.com/).
 
-This page is for information about the page, with us history, contact form and events.
+This page is for information about the app, with us history, contact form and events.
 
 ### Layout
 - Desktop: 1440px
