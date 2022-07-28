@@ -18,3 +18,5 @@ Page created using [Firebase](https://firebase.google.com/) auth, [Bootstrap](ht
 On this page the tourist can see all the posts of other users and also add their own posts and reviews of past and current events. In turn, in a sidebar you can see the day's calendar, which redirects to the Calendar page and also a small list of upcoming events (in less than 15 days).
 
 ![Home](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981008/home_vx0cao.png)
+
+# Calendar
