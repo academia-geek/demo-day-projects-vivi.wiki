@@ -6,4 +6,5 @@
 * [ViVi for Tourists](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists)
 * [Home](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#home)
 * [Calendar](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#calendar)
+* [Localization](https://github.com/academia-geek/demo-day-projects-vivi/wiki/Localization)
 * [Test](https://github.com/academia-geek/demo-day-projects-vivi/wiki/Test)
