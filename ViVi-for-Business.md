@@ -27,6 +27,20 @@ The information to enter is:
 - The start and end date
 - The advertising image
 
-Once this is done, you will be redirected to the schedule section, where you will continue to register for the event.
+Once this is done, you will be redirected to the [schedule](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Business#add-schedule) section, where you will continue to register for the event.
 
 ## Add Schedule
+Page created using [Firebase](https://firebase.google.com/) store, [Ant Design](https://ant.design/) and [Styled Components](https://styled-components.com/)
+
+The organizer must provide the event schedule information
+
+The information to enter is:
+- Name of the activity
+- Place in the city
+- Date and hour exactly
+- A link (if necessary) to buy the event ticket, book a trip, a lodging or more information about it
+
+# List of events
+Page created using [Firebase](https://firebase.google.com/) store, [Ant Design](https://ant.design/) and [Styled Components](https://styled-components.com/)
+
+The organizer can see all the events their registered events. Can update or delete the events, and update or delete the event schedule.
