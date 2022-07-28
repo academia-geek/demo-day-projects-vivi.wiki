@@ -1,4 +1,4 @@
-ViVi for Tourists it's an environment that seeks to promote and bring information closer to the tourist user. On the platform, the user will be able to share experiences, investigate and learn about events, and also interact in different ways.
+**ViVi for Tourists** it's an environment that seeks to promote and bring information closer to the tourist user. On the platform, the user will be able to share experiences, investigate and learn about events, and also interact in different ways.
 
 # Registration
 Page created using [Firebase](https://firebase.google.com/) authentication (Google, Facebook and Email), [Formik](https://formik.org/) validation, [Bootstrap](https://getbootstrap.com/) and [Styled Components](https://styled-components.com/).
