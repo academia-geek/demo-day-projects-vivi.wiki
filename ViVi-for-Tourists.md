@@ -20,8 +20,20 @@ On this page the tourist can see all the posts of other users and also add their
 ![Home](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981008/home_vx0cao.png)
 
 # Navigation Menu
-A left Sidebar created using [Material UI](https://mui.com/) and [React Router DOM](https://reactrouter.com/) for navigation.
+A left Sidebar created using [Material UI](https://mui.com/), [Styled Components](https://styled-components.com/) and [React Router DOM](https://reactrouter.com/) for navigation.
 
-The user can navigate the [Home](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#home), [Calendar](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#calendar), [Profile](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#profile), [Favorites](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#favorites), Contact, Help and Logout.
+The tourist can navigate the [Home](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#home), [Calendar](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#calendar), [Profile](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#profile), [Favorites](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#favorites), Contact, Help and Logout.
 
 ![Navigation Menu](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981009/menu_psu98n.png)
+
+# Calendar
+Page created using [Ant Design](https://ant.design/), [Styled Components](https://styled-components.com/) and [Bootstrap](https://getbootstrap.com/)
+
+On this page, tourists can search for the event by filtering it by day, they also have the possibility of adding it to favorites, viewing the temperature of the event location, opening a map and traveling to the event location in real time, and also see the event schedule.
+
+The sidebar on the right changes and shows free Colombian tourist places, encouraging them to get to know this beautiful country.
+
+![Calendar](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981007/calendar_lmvr1k.png)
+![Calendar](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981007/events_qvmjxf.png)
+
+- ## Schedule
