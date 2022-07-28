@@ -15,8 +15,13 @@ Page created using [Firebase](https://firebase.google.com/) authentication (Goog
 # Home
 Page created using [Firebase](https://firebase.google.com/) auth, [Bootstrap](https://getbootstrap.com/) and [Styled Components](https://styled-components.com/).
 
-On this page the tourist can see all the posts of other users and also add their own posts and reviews of past and current events. In turn, in a sidebar you can see the day's calendar, which redirects to the Calendar page and also a small list of upcoming events (in less than 15 days).
+On this page the tourist can see all the posts of other users and also add their own posts and reviews of past and current events. In turn, in a sidebar you can see the day's calendar, which redirects to the [Calendar](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#calendar) page and also a small list of upcoming events (in less than 15 days).
 
 ![Home](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981008/home_vx0cao.png)
 
-# Calendar
+# Navigation Menu
+A left Sidebar created using [Material UI](https://mui.com/) and [React Router DOM](https://reactrouter.com/) for navigation.
+
+The user can navigate the [Home](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#home), [Calendar](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#calendar), [Profile](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#profile), [Favorites](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists#favorites), Contact, Help and Logout.
+
+![Navigation Menu](https://res.cloudinary.com/divjxvhtz/image/upload/v1658981009/menu_psu98n.png)
