@@ -35,3 +35,4 @@ This page is for information about the page, with us history, contact form and e
 
 # [ViVi for Tourists](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Tourists)
 # [ViVi for Business](https://github.com/academia-geek/demo-day-projects-vivi/wiki/ViVi-for-Business)
+# [Localization](https://github.com/academia-geek/demo-day-projects-vivi/wiki/Localization)
